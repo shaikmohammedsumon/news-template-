@@ -1,0 +1,194 @@
+ body {
+   font-family: 'Kalpurush', sans-serif;
+ }
+
+ /* Hide scrollbar */
+ ::-webkit-scrollbar {
+   display: none;
+ }
+
+
+ /* Start Navbar */
+ .glass-nav {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   z-index: 1;
+   background: rgba(16, 0, 37, 0.85);
+   backdrop-filter: blur(12px);
+   -webkit-backdrop-filter: blur(12px);
+   box-shadow: 4px 4px 20px rgba(0, 0, 0, 0.25),
+     -4px -4px 20px rgba(255, 255, 255, 0.1);
+   border: 1px solid rgba(255, 255, 255, 0.2);
+   padding: 15px 0;
+   color: white;
+ }
+
+ /* Logo */
+ .logo {
+   width: 80px;
+   height: 45px;
+   border-radius: 6px;
+ }
+
+ .carousel-cell {
+   text-align: center;
+   font-weight: bold;
+   font-size: 20px;
+   cursor: pointer;
+   outline: none !important;
+   box-shadow: none !important;
+   border: none !important;
+   user-select: none;
+ }
+
+ .carousel-cell a {
+   display: inline-block;
+   background-color: rgb(80, 60, 107);
+   color: white;
+   padding: 5px 25px;
+   margin: 0 5px;
+   border-left: 3px solid rgb(255, 0, 0);
+   border-radius: 8px;
+   text-decoration: none;
+   transition: all 0.3s ease;
+ }
+
+ .carousel-cell a:hover {
+   background-color: rgb(120, 80, 150);
+   transform: scale(1.05);
+ }
+
+ .carousel-cell.is-selected a {
+   color: white;
+   transform: scale(1.1);
+
+ }
+
+ .title-h3 {
+   border-radius: 10px;
+   padding: 3px 10px;
+ }
+
+ /* End Navbar */
+
+ .letest-p p {
+   font-size: 15px;
+ }
+
+
+ .news-slide {
+   width: 280px;
+   /* Slide width */
+   margin-right: 15px;
+   /* Gap between slides */
+   text-align: left;
+   cursor: pointer;
+   user-select: none;
+ }
+
+ .news-slide:focus {
+   outline: none !important;
+ }
+
+ .title-h3 a {
+   text-decoration: none;
+   color: white;
+ }
+
+ a {
+   text-decoration: none;
+   color: black;
+ }
+
+
+ .news-slide {
+   width: 300px;
+   /* Slide width */
+   margin-right: 15px;
+   /* Space between slides */
+ }
+
+ .news-slide:focus {
+   outline: none !important;
+ }
+
+ .card {
+   display: flex;
+   flex-direction: column;
+   height: 100%;
+   /* Full height of slide */
+ }
+
+ /* Bottom section (timestamp + image) stays at bottom */
+ .card .bottom-section {
+   margin-top: auto;
+ }
+
+ .card img {
+   object-fit: cover;
+   height: 180px;
+ }
+
+ .more-button {
+   width: 100%;
+   margin-top: 20px;
+ }
+
+ .letest-p {
+   font-size: 12px;
+   justify-content: space-between;
+ }
+
+
+ .more-button a {
+   display: block;
+   /* Make the link behave like a block */
+   text-align: center;
+   /* Center the text inside */
+   padding: 10px;
+   width: 100%;
+   /* Full width now works */
+   border: 1px solid red;
+   border-radius: 5px;
+   /* optional: rounded corners */
+   text-decoration: none;
+   /* optional: remove underline */
+   color: red;
+   /* optional: match border color */
+   transition: 0.3s;
+ }
+
+ .more-button a:hover {
+   background-color: red;
+   color: white;
+ }
+
+ .footer a {
+   padding: 5px 15px;
+
+ }
+
+ .footer a:hover {
+   background-color: rgb(69, 36, 255);
+   color: white;
+   border-radius: 5px;
+ }
+
+ .carousel-progress {
+   height: 4px;
+   background: #eee;
+   width: 100%;
+   margin-top: 5px;
+   border-radius: 5px;
+   overflow: hidden;
+ }
+
+ .carousel-progress-bar {
+   height: 4px;
+   width: 0%;
+   background: red;
+   transition: width 0.1s linear;
+   border-radius: 5px;
+ }
